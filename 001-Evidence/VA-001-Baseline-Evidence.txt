@@ -1,0 +1,55 @@
+VULNERABILITY ASSESSMENT & REMEDIATION
+
+Case ID: VA-001
+Analyst: Abdi Tadese Alemu
+Date: 23 December 2026
+Environment: Oracle VirtualBox
+Target Machine: CLIENT01
+Scope: Windows security patch assessment
+
+INITIAL SYSTEM INFORMATION
+
+Operating System: Windows 11 Pro
+Version: 25H2
+OS Build: 26200.8037
+Snapshot: VA-001-Before-Remediation
+
+INITIAL FINDINGS
+
+Windows Update reported missing important security
+updates. Pending updates included Windows security,
+Microsoft Defender and .NET Framework updates.
+
+NETWORK PREPARATION
+
+I preserved the existing ADLAB internal network
+and configured a second network adapter using NAT.
+I verified internet connectivity inside CLIENT01.
+
+REMEDIATION
+
+I initiated the available Windows updates and
+captured evidence of the installation progress.
+
+Current Status: Remediation in progress
+Verification Status: Pending
+
+REMEDIATION AND VERIFICATION
+Case ID: VA-001
+Date: 23 December 2026
+Target: CLIENT01
+Operating System: Windows 11 Pro 25H2
+Finding:
+Missing important security updates.
+Remediation Performed:
+Downloaded and installed available Windows
+security updates and restarted the virtual machine.
+Verification Results:
+Original OS Build: 26200.8037
+Updated OS Build: 26200.10253
+Windows Update Status: You're up to date
+Update History: Successful installation confirmed.
+Final Status:
+RESOLVED - Identified Windows update gap.
+Supporting Evidence:
+Screenshots 01 through 06.
